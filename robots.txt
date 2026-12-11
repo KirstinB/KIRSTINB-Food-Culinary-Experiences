@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kirstinb.github.io/kirstinb-website/sitemap.xml
